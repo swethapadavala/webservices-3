@@ -1,0 +1,7 @@
+from flask import flask
+app=flask(_name_)
+@app.route('/')
+def home():
+return "welcome to cloud computing"
+if_name__='_name_':
+app.run(hos='0.0.0.0',por=5000)
